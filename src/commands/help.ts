@@ -3,7 +3,7 @@ import { ExtraReplyMessage } from 'telegraf/typings/telegram-types'
 
 const plaintextButton = Markup.inlineKeyboard([
   Markup.urlButton(
-    '🔐 Plaintext: password manager',
+    '🔐 Post-quantum password manager',
     'https://getplaintext.org/?utm_source=cas-ban-bot&utm_medium=telegram&utm_campaign=help-cas-ban-bot'
   ),
 ])
